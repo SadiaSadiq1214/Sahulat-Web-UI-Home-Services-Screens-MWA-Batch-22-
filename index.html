@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e7a3e">
+  <title>Sahulat | Find and book local services in Karachi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#home">
+        <span class="brand-icon" aria-hidden="true"></span> Sahulat
+      </a>
+      <div class="nav-links">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#providers">Providers</a>
+        <a class="button button-outline" href="#bookings">My bookings</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="home" data-screen>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+          <div>
+            <p class="eyebrow location-label">Available in Karachi</p>
+            <h1 id="hero-title">Local help.<br><span>Booked in minutes.</span></h1>
+            <p class="hero-copy">
+              From AC repair to deep cleaning, find a local provider,
+              compare ratings and choose a time that works for you.
+            </p>
+            <form id="search-form" class="hero-search" role="search">
+              <label class="sr-only" for="search">Search by service, provider or area</label>
+              <input id="search" type="search" placeholder="Try a service, provider or area">
+              <button class="button button-primary" type="submit">Search</button>
+            </form>
+          </div>
+
+          <figure class="hero-photo hero-home" aria-hidden="true">
+            <span class="hero-home-icon"></span>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container section" aria-labelledby="services-title">
+        <div class="section-heading category-heading">
+          <h2 id="services-title">Explore services</h2>
+          <a href="#providers">Browse all providers</a>
+        </div>
+
+        <div class="categories" aria-label="Service categories">
+          <button type="button" class="category" data-category="Home Services" aria-pressed="false">
+            <span class="category-icon" aria-hidden="true">⌂</span>
+            <strong>Home Services</strong>
+            <small>Repairs &amp; cleaning</small>
+          </button>
+          <button type="button" class="category" data-category="Health" aria-pressed="false">
+            <span class="category-icon category-blue" aria-hidden="true">✚</span>
+            <strong>Health</strong>
+            <small>Care &amp; wellness</small>
+          </button>
+          <button type="button" class="category" data-category="Bills &amp; Top-ups" aria-pressed="false">
+            <span class="category-icon category-blue" aria-hidden="true">↯</span>
+            <strong>Bills &amp; Top-ups</strong>
+            <small>Payments &amp; recharge</small>
+          </button>
+          <button type="button" class="category" data-category="Education" aria-pressed="false">
+            <span class="category-icon" aria-hidden="true">▤</span>
+            <strong>Education</strong>
+            <small>Tutors &amp; lessons</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="container section featured" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="featured-title">Top-rated home services</h2>
+            <p>Browse verified providers from the demo directory.</p>
+          </div>
+          <a class="button button-outline" href="#providers" id="browse-home">See home providers</a>
+        </div>
+        <div id="featured-list" class="provider-grid"></div>
+      </section>
+    </div>
+
+    <section id="providers" class="container section providers" data-screen aria-labelledby="providers-title" hidden>
+      <div class="section-heading">
+        <div class="page-heading">
+          <h1 id="providers-title" tabindex="-1">Service providers</h1>
+          <p id="result-count" role="status">Loading providers…</p>
+        </div>
+        <div class="filters">
+          <div class="provider-search">
+            <label for="provider-search">Search providers</label>
+            <input id="provider-search" type="search" placeholder="Name, service or area">
+          </div>
+          <div>
+            <label for="category-filter">Category</label>
+            <select id="category-filter"><option value="">All categories</option></select>
+          </div>
+          <div>
+            <label for="area-filter">Area</label>
+            <select id="area-filter"><option value="">All areas</option></select>
+          </div>
+          <button type="button" id="reset-filters" class="button button-outline">Clear</button>
+        </div>
+      </div>
+
+      <div id="provider-list" class="provider-grid">
+        <article class="provider-card" data-years="6" data-min="3000" data-max="9000">
+          <div class="card-top">
+            <span class="avatar" aria-hidden="true">FR</span>
+            <span class="verified">✓ Verified</span>
+          </div>
+          <span class="provider-category">Home Services</span>
+          <h3>Fahad Rizvi</h3>
+          <p class="provider-service">Deep Cleaning</p>
+          <p class="provider-areas muted">DHA · Lyari · Nazimabad</p>
+          <div class="card-footer">
+            <span class="rating"><span aria-hidden="true">★</span> <strong class="provider-score">4.90</strong> / 5</span>
+            <button class="button button-outline" type="button">View profile</button>
+          </div>
+        </article>
+
+        <article class="provider-card" data-years="18" data-min="2500" data-max="7000">
+          <div class="card-top">
+            <span class="avatar" aria-hidden="true">SS</span>
+            <span class="verified">✓ Verified</span>
+          </div>
+          <span class="provider-category">Home Services</span>
+          <h3>Sana Siddiqui</h3>
+          <p class="provider-service">Pest Control</p>
+          <p class="provider-areas muted">Saddar · North Nazimabad</p>
+          <div class="card-footer">
+            <span class="rating"><span aria-hidden="true">★</span> <strong class="provider-score">4.89</strong> / 5</span>
+            <button class="button button-outline" type="button">View profile</button>
+          </div>
+        </article>
+
+        <article class="provider-card" data-years="5" data-min="800" data-max="3000">
+          <div class="card-top">
+            <span class="avatar" aria-hidden="true">AF</span>
+            <span class="verified">✓ Verified</span>
+          </div>
+          <span class="provider-category">Home Services</span>
+          <h3>Amna Farooqui</h3>
+          <p class="provider-service">Electrician</p>
+          <p class="provider-areas muted">DHA · North Nazimabad</p>
+          <div class="card-footer">
+            <span class="rating"><span aria-hidden="true">★</span> <strong class="provider-score">4.89</strong> / 5</span>
+            <button class="button button-outline" type="button">View profile</button>
+          </div>
+        </article>
+
+        <article class="provider-card" data-years="11" data-min="1000" data-max="2500">
+          <div class="card-top">
+            <span class="avatar" aria-hidden="true">AB</span>
+            <span class="verified">✓ Verified</span>
+          </div>
+          <span class="provider-category">Health</span>
+          <h3>Asad Baig</h3>
+          <p class="provider-service">GP Consultation</p>
+          <p class="provider-areas muted">Korangi · Nazimabad · Saddar</p>
+          <div class="card-footer">
+            <span class="rating"><span aria-hidden="true">★</span> <strong class="provider-score">4.94</strong> / 5</span>
+            <button class="button button-outline" type="button">View profile</button>
+          </div>
+        </article>
+
+        <article class="provider-card" data-years="15" data-min="1500" data-max="6000">
+          <div class="card-top">
+            <span class="avatar" aria-hidden="true">LI</span>
+            <span class="verified">✓ Verified</span>
+          </div>
+          <span class="provider-category">Health</span>
+          <h3>Laiba Iqbal</h3>
+          <p class="provider-service">Lab Test at Home</p>
+          <p class="provider-areas muted">North Nazimabad · Nazimabad</p>
+          <div class="card-footer">
+            <span class="rating"><span aria-hidden="true">★</span> <strong class="provider-score">4.92</strong> / 5</span>
+            <button class="button button-outline" type="button">View profile</button>
+          </div>
+        </article>
+
+        <article class="provider-card" data-years="3" data-min="2500" data-max="8000">
+          <div class="card-top">
+            <span class="avatar" aria-hidden="true">AK</span>
+            <span class="verified">✓ Verified</span>
+          </div>
+          <span class="provider-category">Education</span>
+          <h3>Amna Khan</h3>
+          <p class="provider-service">Quran Tutor</p>
+          <p class="provider-areas muted">Malir · Gulshan-e-Iqbal · Lyari</p>
+          <div class="card-footer">
+            <span class="rating"><span aria-hidden="true">★</span> <strong class="provider-score">4.92</strong> / 5</span>
+            <button class="button button-outline" type="button">View profile</button>
+          </div>
+        </article>
+
+        <article class="provider-card" data-years="6" data-min="3000" data-max="12000">
+          <div class="card-top">
+            <span class="avatar" aria-hidden="true">AS</span>
+            <span class="verified">✓ Verified</span>
+          </div>
+          <span class="provider-category">Education</span>
+          <h3>Ahmed Siddiqui</h3>
+          <p class="provider-service">Home Tutor (Math)</p>
+          <p class="provider-areas muted">Saddar · Lyari · Nazimabad · FB Area</p>
+          <div class="card-footer">
+            <span class="rating"><span aria-hidden="true">★</span> <strong class="provider-score">4.90</strong> / 5</span>
+            <button class="button button-outline" type="button">View profile</button>
+          </div>
+        </article>
+
+        <article class="provider-card" data-years="10" data-min="2000" data-max="25000">
+          <div class="card-top">
+            <span class="avatar" aria-hidden="true">SJ</span>
+            <span class="verified">✓ Verified</span>
+          </div>
+          <span class="provider-category">Bills &amp; Top-ups</span>
+          <h3>Saad Javed</h3>
+          <p class="provider-service">Electricity Bill</p>
+          <p class="provider-areas muted">Lyari · Clifton</p>
+          <div class="card-footer">
+            <span class="rating"><span aria-hidden="true">★</span> <strong class="provider-score">4.87</strong> / 5</span>
+            <button class="button button-outline" type="button">View profile</button>
+          </div>
+        </article>
+      </div>
+
+      <button id="load-more" type="button" class="button button-outline" hidden>Show more providers</button>
+    </section>
+
+    <section id="bookings" class="container section bookings" data-screen aria-labelledby="bookings-title" hidden>
+      <div class="page-heading">
+        <h1 id="bookings-title" tabindex="-1">My bookings</h1>
+      </div>
+      <p class="muted">View and manage the bookings you made on this browser.</p>
+      <p id="booking-notice" class="notice" role="status" hidden></p>
+      <div id="booking-list" class="booking-list"></div>
+      <a class="button button-primary" href="#providers">Find a provider</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home">
+            <span class="brand-icon" aria-hidden="true"></span> Sahulat
+          </a>
+          <p>Find local professionals for your everyday needs. Compare providers and book a time that suits you.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h2 class="footer-heading">Quick links</h2>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#providers">Browse providers</a></li>
+            <li><a href="#bookings">My bookings</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav footer-services" aria-label="Footer service categories">
+          <h2 class="footer-heading">Our services</h2>
+          <ul>
+            <li><a href="#providers" data-footer-category="Home Services">Home Services</a></li>
+            <li><a href="#providers" data-footer-category="Health">Health</a></li>
+            <li><a href="#providers" data-footer-category="Education">Education</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-location">
+          <h2 class="footer-heading">Service area</h2>
+          <p><span class="footer-pin" aria-hidden="true"></span> Karachi, Pakistan</p>
+          <p>Filter providers by area to find services near you.</p>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <p>© 2026 Sahulat · FemHack MWAD demo</p>
+        <button type="button" class="footer-top">Back to top</button>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="provider-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <form method="dialog">
+        <button class="close-button" aria-label="Close dialog" autofocus>×</button>
+      </form>
+      <h2 id="dialog-title" tabindex="-1">Provider profile</h2>
+
+      <div id="profile-panel">
+        <p id="profile-service" class="muted"></p>
+        <dl id="profile-details" class="profile-details"></dl>
+        <button type="button" id="book-now" class="button button-primary">Book now</button>
+      </div>
+
+      <form id="booking-form" novalidate hidden>
+        <p id="booking-provider" class="muted"></p>
+        <p id="booking-hint" class="muted">Choose a demo time slot. The booking is saved in this browser.</p>
+
+        <div class="form-grid">
+          <div>
+            <label for="name">Full name</label>
+            <input id="name" name="name" autocomplete="name" required maxlength="60" aria-describedby="name-error">
+            <small id="name-error" class="error"></small>
+          </div>
+
+          <div>
+            <label for="phone">Mobile number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="20"
+                   placeholder="03xx xxxxxxx" aria-describedby="phone-error">
+            <small id="phone-error" class="error"></small>
+          </div>
+
+          <div>
+            <label for="area">Area</label>
+            <select id="area" name="area" required aria-describedby="area-error"></select>
+            <small id="area-error" class="error"></small>
+          </div>
+
+          <div>
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required aria-describedby="date-error">
+            <small id="date-error" class="error"></small>
+          </div>
+
+          <div>
+            <label for="slot">Time slot</label>
+            <select id="slot" name="slot" required aria-describedby="slot-error">
+              <option value="">Select a time</option>
+              <option value="09:00">9:00 AM – 11:00 AM</option>
+              <option value="12:00">12:00 PM – 2:00 PM</option>
+              <option value="15:00">3:00 PM – 5:00 PM</option>
+              <option value="18:00">6:00 PM – 8:00 PM</option>
+            </select>
+            <small id="slot-error" class="error"></small>
+          </div>
+
+          <div class="wide">
+            <label for="notes">Notes <span class="muted">(optional)</span></label>
+            <textarea id="notes" name="notes" rows="3" maxlength="200"
+                      aria-describedby="notes-hint notes-error"
+                      placeholder="Anything the provider should know?"></textarea>
+            <small id="notes-hint" class="muted">Up to 200 characters.</small>
+            <small id="notes-error" class="error"></small>
+          </div>
+        </div>
+
+        <p id="form-error" class="error" role="alert"></p>
+        <div class="form-actions">
+          <button class="button button-outline" id="back-to-profile" type="button">Back to profile</button>
+          <button class="button button-primary" type="submit">Submit booking</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <template id="booking-template">
+    <article class="booking-card">
+      <div class="booking-info">
+        <h3></h3>
+        <p></p>
+        <p class="booking-notes muted"></p>
+      </div>
+      <div class="booking-actions">
+        <span class="status-chip"></span>
+        <button class="button button-outline cancel-booking" type="button">Cancel booking</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
